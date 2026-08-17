@@ -1,0 +1,13 @@
+[project]
+name = "vis"
+version = "0.1.0"
+description = "Nazarr lox"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "aiogram>=3.30.0",
+    "aiohttp[speedups]>=3.14.3",
+    "python-dotenv>=1.2.3",
+    "rich>=15.0.0",
+    "winloop>=0.6.3",
+]
