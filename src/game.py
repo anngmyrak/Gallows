@@ -2,7 +2,7 @@ class Gallows:
     def __init__(self, word: str, gameMode: int):
         self.gameMode = gameMode
         self.word = word.lower()
-        self.attempts = 9
+        self.attempts = 6
         self.guessed_letters = set()
         self.not_guessed_letters = set()
         self.pole = ["_"] * len(word)

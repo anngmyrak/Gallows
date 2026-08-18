@@ -5,6 +5,7 @@ from dotenv import load_dotenv
 from aiogram import Bot, Dispatcher, F
 from aiogram.filters import CommandStart
 from aiogram.utils.keyboard import InlineKeyboardBuilder
+from aiogram.types import FSInputFile
 
 from game import Gallows
 from random_word import getRandomWord
@@ -19,14 +20,14 @@ games = {}
 async def command_start(message):
     builder = InlineKeyboardBuilder()
 
-    for i in range(1, 4):
+    for i in range(1, 5):
         builder.button(text=f"{i}", callback_data=f"mode_{i}")
 
     builder.adjust(1)
 
     await message.answer(f"""Привіт, {message.from_user.full_name}!
 Вітаю у грі шибениця!
-Твоє завдання - відгадати слово, яке я загадав. У тебе є 9 спроб. Кожна невдала спроба наближає тебе до шибениці. Удачі!
+Твоє завдання - відгадати слово, яке я загадав. У тебе є 6 спроб. Кожна невдала спроба наближає тебе до шибениці. Удачі!
 
 Обери складність""", reply_markup=builder.as_markup())
 
